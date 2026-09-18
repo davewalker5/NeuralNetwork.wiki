@@ -627,9 +627,3 @@ Training retains every per-example evaluation for every update, so memory usage 
 On perfectly separable data, loss can continue falling as parameter magnitudes grow. This example uses a fixed update count and does not claim to find a finite optimal weight.
 
 Correct predictions on the training examples alone do not establish performance on unseen data.
-
----
-
-## References
-
-- [Fixed Single Neuron](Single%20Neuron.md)
