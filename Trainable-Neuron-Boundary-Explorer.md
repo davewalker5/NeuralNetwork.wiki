@@ -1,5 +1,3 @@
-# Trainable Neuron Boundary Explorer
-
 ## Overview
 
 <img src="https://github.com/davewalker5/NeuralNetwork/blob/main/diagrams/boundary-explorer.png" width="100%">
